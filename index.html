@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>제값연구소 · 영상 속 제품 목록</title>
-  <meta name="description" content="이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 영상에서 다룬 제품을 편별로 모았습니다. 버튼을 누르면 쿠팡 판매 페이지가 열립니다.">
+  <meta name="description" content="이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 영상에서 다룬 제품을 편별로 모았습니다. 시험에서 같았던 것, 갈린 것, 살 때 확인할 칸을 먼저 적고 제품을 그 아래에 둡니다. 버튼을 누르면 쿠팡 판매 페이지가 열립니다.">
   <style>
   * { box-sizing: border-box; }
   body { margin: 0; background: #fff8ea; color: #1f2433; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; line-height: 1.55; word-break: keep-all; }
@@ -19,6 +19,12 @@
   section { margin-top: 34px; scroll-margin-top: 12px; }
   h2 { margin: 0; font-size: 21px; line-height: 1.35; }
   .criterion { display: inline-block; margin: 8px 0 0; padding: 3px 10px; border-radius: 6px; background: #ffd23f; font-size: 14px; font-weight: 700; }
+  .criteria { margin: 14px 0 0; display: grid; gap: 8px; }
+  .criteria div { padding: 10px 14px; border: 2px solid #1f2433; border-radius: 12px; background: #ffffff; }
+  .criteria h3 { display: inline-block; margin: 0 0 4px; padding: 2px 9px; border-radius: 6px; background: #1f2433; color: #ffd23f; font-size: 13px; }
+  .criteria dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; font-size: 14px; }
+  .criteria dt { color: #6a7083; }
+  .criteria dd { margin: 0; font-weight: 700; text-align: right; }
   ul { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 12px; }
   li { padding: 16px; border: 2px solid #1f2433; border-radius: 14px; background: #ffffff; }
   .tier { display: inline-block; padding: 2px 9px; border-radius: 6px; color: #ffffff; font-size: 13px; font-weight: 700; }
@@ -40,7 +46,7 @@
     <header>
       <h1>제값연구소</h1>
       <p class="tagline">그 물건, 제값 할까?</p>
-      <p class="intro">영상에서 다룬 제품을 편별로 모았습니다. 버튼을 누르면 쿠팡 판매 페이지가 열립니다.</p>
+      <p class="intro">영상에서 다룬 제품을 편별로 모았습니다. 시험에서 같았던 것, 갈린 것, 살 때 확인할 칸을 먼저 적고 제품을 그 아래에 둡니다. 버튼을 누르면 쿠팡 판매 페이지가 열립니다.</p>
     </header>
     <nav>
       <a href="#JegapHumidifier">가습기</a>
@@ -51,10 +57,12 @@
       <a href="#JegapFloorMat">층간소음 매트</a>
       <a href="#JegapTumbler">텀블러</a>
       <a href="#JegapClothingCare">의류관리기</a>
+      <a href="#JegapHairDryer">헤어드라이어</a>
     </nav>
     <section id="JegapHumidifier">
       <h2>가열식 가습기 전기요금은 초음파식의 몇 배?</h2>
       <p class="criterion">판정 기준 = 방 크기</p>
+      
       <ul>
       <li>
         <span class="tier" style="background: #27ae60">가성비</span><span class="suits">작은 방 · 15㎡까지</span>
@@ -87,6 +95,7 @@
     <section id="JegapCarbonMat">
       <h2>비싼 탄소매트가 더 빨리 따뜻해질까?</h2>
       <p class="criterion">판정 기준 = 깔고 쓰는 방식</p>
+      
       <ul>
       <li>
         <span class="tier" style="background: #27ae60">가성비</span><span class="suits">패드 덧깔기 · 데우는 데 12분</span>
@@ -119,6 +128,7 @@
     <section id="JegapAirFilter">
       <h2>반값 호환필터, 정품만큼 걸러 줄까?</h2>
       <p class="criterion">판정 기준 = 내 청정기 기종</p>
+      
       <ul>
       <li>
         <span class="tier" style="background: #27ae60">삼성</span><span class="suits">두 기준 통과 · 정품의 44%</span>
@@ -149,6 +159,20 @@
     <section id="JegapBattery">
       <h2>다이소 건전지, 정말 빨리 닳을까?</h2>
       <p class="criterion">판정 기준 = 크기와 사용 기한</p>
+      <div class="criteria">
+      <div>
+        <h3>같은 것</h3>
+        <dl><dt>새는지·중금속</dt><dd>14종 모두 이상 없음</dd><dt>지속시간</dt><dd>최대 1.2~1.3배 차이</dd></dl>
+      </div>
+      <div>
+        <h3>갈린 것</h3>
+        <dl><dt>10~12개들이 개당 값</dt><dd>200~1,375원</dd><dt>100원당 지속시간</dt><dd>최대 8.6배 차이</dd><dt>사용 권장 기한</dt><dd>5~12년</dd></dl>
+      </div>
+      <div>
+        <h3>확인할 칸</h3>
+        <dl><dt>포장의 권장 기한</dt><dd>오래 둘수록 긴 것</dd><dt>묶음 크기</dt><dd>20개 이상이 최대 3.2배 저렴</dd></dl>
+      </div>
+      </div>
       <ul>
       <li>
         <span class="tier" style="background: #27ae60">AAA형</span><span class="suits">값 대비 · 최대 8.6배</span>
@@ -181,6 +205,20 @@
     <section id="JegapMotionDesk">
       <h2>비싼 모션데스크, 조절 폭도 더 넓을까?</h2>
       <p class="criterion">판정 기준 = 내 키와 최고 높이</p>
+      <div class="criteria">
+      <div>
+        <h3>같은 것</h3>
+        <dl><dt>모터·상판</dt><dd>7종 모두 듀얼 모터·파티클보드</dd><dt>충돌·과부하 방지</dt><dd>7종 모두 있음</dd><dt>1만 회 내구성</dt><dd>7종 중 6종 우수</dd></dl>
+      </div>
+      <div>
+        <h3>갈린 것</h3>
+        <dl><dt>다리 구조</dt><dd>2단 5종 · 3단 2종</dd><dt>높이 조절 폭</dt><dd>39.7~64.0cm</dd><dt>보유 기능</dt><dd>3~9개 · 높이 메모리 6종</dd></dl>
+      </div>
+      <div>
+        <h3>확인할 칸</h3>
+        <dl><dt>최저 높이</dt><dd>62.1~72.6cm · 내 키에 맞게</dd><dt>높이 메모리</dt><dd>없는 제품도 있음</dd><dt>무게</dt><dd>41.3~51.3kg · 조립 주의</dd></dl>
+      </div>
+      </div>
       <ul>
       <li>
         <span class="tier" style="background: #27ae60">최저가</span><span class="suits">내구성·소음 · 둘 다 우수</span>
@@ -213,6 +251,20 @@
     <section id="JegapFloorMat">
       <h2>비싼 층간소음 매트, 뛰는 소리 더 줄일까?</h2>
       <p class="criterion">판정 기준 = 내구성과 미끄럼</p>
+      <div class="criteria">
+      <div>
+        <h3>같은 것</h3>
+        <dl><dt>재질</dt><dd>8종 모두 PU 겉감·PE 충전재</dd><dt>가벼운 충격음</dt><dd>16~17dB 줄임</dd><dt>뛰는 소리</dt><dd>4~5dB 줄임</dd></dl>
+      </div>
+      <div>
+        <h3>갈린 것</h3>
+        <dl><dt>눌림 변형</dt><dd>3.7~12.2%</dd><dt>겉감 마모</dt><dd>3~29mg</dd><dt>바닥 미끄럼 방지</dt><dd>29~82N</dd></dl>
+      </div>
+      <div>
+        <h3>확인할 칸</h3>
+        <dl><dt>보증 기간</dt><dd>1~12개월로 달랐음</dd><dt>펼친 크기</dt><dd>210×200 ~ 280×280cm</dd></dl>
+      </div>
+      </div>
       <ul>
       <li>
         <span class="tier" style="background: #27ae60">가격</span><span class="suits">값을 아끼면 · 최저가</span>
@@ -245,6 +297,20 @@
     <section id="JegapTumbler">
       <h2>비싼 텀블러가 더 오래 따뜻할까?</h2>
       <p class="criterion">판정 기준 = 뚜껑 형태</p>
+      <div class="criteria">
+      <div>
+        <h3>같은 것</h3>
+        <dl><dt>유해물질</dt><dd>13종 모두 기준 충족</dd><dt>인쇄·도장</dt><dd>13종 모두 기준 충족</dd></dl>
+      </div>
+      <div>
+        <h3>갈린 것</h3>
+        <dl><dt>24시간 뒤 보온</dt><dd>22.5~48.6℃</dd><dt>24시간 뒤 보냉</dt><dd>12.8~20.3℃</dd><dt>세척 평가</dt><dd>2.2~4.4점</dd></dl>
+      </div>
+      <div>
+        <h3>확인할 칸</h3>
+        <dl><dt>뚜껑 형태</dt><dd>보온병형이 평균 11.6℃ 높음</dd><dt>입구 지름</dt><dd>50~86mm</dd><dt>첫 사용 전</dt><dd>세척 · 6종 연마제 검출</dd></dl>
+      </div>
+      </div>
       <ul>
       <li>
         <span class="tier" style="background: #27ae60">컵형</span><span class="suits">책상에 두면 · 26.2도</span>
@@ -277,19 +343,25 @@
       <p class="source">출처: 서울YWCA 보도자료 '텀블러 13개 제품 품질비교 결과', 대한민국 정책브리핑(www.korea.kr) 2024.3.5</p>
     </section>
     <section id="JegapClothingCare">
-      <h2>200만 원대 의류관리기, 구김도 펴 줄까?</h2>
+      <h2>의류관리기 3대, 성적은 같았는데 뭐가 갈렸을까?</h2>
       <p class="criterion">판정 기준 = 자주 쓰는 코스</p>
+      <div class="criteria">
+      <div>
+        <h3>같은 것</h3>
+        <dl><dt>구김 제거</dt><dd>3종 모두 2.5~3.0등급</dd><dt>탈취·살균</dt><dd>3종 모두 99% 이상</dd><dt>건조도</dt><dd>3종 모두 100% 이상</dd></dl>
+      </div>
+      <div>
+        <h3>갈린 것</h3>
+        <dl><dt>셔츠 1벌 건조</dt><dd>39 · 54 · 90분</dd><dt>2시간 제습량</dt><dd>567~937mL</dd><dt>소음</dt><dd>44dB 이하 1종 · 48dB 이하 2종</dd></dl>
+      </div>
+      <div>
+        <h3>확인할 칸</h3>
+        <dl><dt>한 번에 몇 벌</dt><dd>3벌 또는 5벌</dd><dt>옷 양 맞춤 건조</dt><dd>있음 2종 · 없음 1종</dd><dt>부가 기능</dt><dd>공기청정 1종 · 바지 관리 2종</dd></dl>
+      </div>
+      </div>
       <ul>
       <li>
-        <span class="tier" style="background: #27ae60">표준</span><span class="suits">매일 돌리면 · 표준 31분</span>
-        <h3>LG전자 SC5MSR82S</h3>
-        <p class="facts">230만 원대 · 전기 연 7,900원</p>
-        <p class="drawback">단점: 건조 코스 전력 686Wh로 3종 중 최다</p>
-        <a class="buy" href="https://link.coupang.com/a/jnUa19yOmi" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-        <p class="listing">연결 상품: LG 스타일러 오브제컬렉션(2026 NEW) SC5MSR82S, 에센스화이트</p>
-      </li>
-      <li>
-        <span class="tier" style="background: #2d8fe8">건조</span><span class="suits">빨래 말리면 · 5벌 67분</span>
+        <span class="tier" style="background: #27ae60">건조</span><span class="suits">빨래까지 말리면 · 5벌 67분</span>
         <h3>삼성전자 DF90H24R4D</h3>
         <p class="facts">200만 원대 · 전기 연 9,100원</p>
         <p class="drawback">단점: 표준 코스 전력 397Wh로 3종 중 최다</p>
@@ -297,7 +369,15 @@
         <p class="listing">연결 상품: [삼성] 에어드레서, 클린화이트, DF90H24R4D</p>
       </li>
       <li>
-        <span class="tier" style="background: #8e44ad">소음</span><span class="suits">조용하게 · 44dB 이하</span>
+        <span class="tier" style="background: #2d8fe8">표준</span><span class="suits">매일 한두 벌이면 · 표준 31분</span>
+        <h3>LG전자 SC5MSR82S</h3>
+        <p class="facts">230만 원대 · 전기 연 7,900원</p>
+        <p class="drawback">단점: 건조 코스 전력 686Wh로 3종 중 최다</p>
+        <a class="buy" href="https://link.coupang.com/a/jnUa19yOmi" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+        <p class="listing">연결 상품: LG 스타일러 오브제컬렉션(2026 NEW) SC5MSR82S, 에센스화이트</p>
+      </li>
+      <li>
+        <span class="tier" style="background: #8e44ad">소음</span><span class="suits">조용한 쪽이면 · 44dB 이하</span>
         <h3>코웨이 FAD-02S</h3>
         <p class="facts">220만 원대 · 전기 연 7,600원</p>
         <p class="drawback">단점: 최대 3벌 · 표준 코스 45분으로 가장 김</p>
@@ -309,11 +389,76 @@
       <p class="source">가격대는 2026.12 판매가 · 전기요금은 연 144회 기준</p>
       <p class="source">자료: 한국소비자원 의류관리기 3종 품질비교 (2026.9)</p>
     </section>
+    <section id="JegapHairDryer">
+      <h2>드라이기 10대 시험, 점수로 합치면 맨 위는?</h2>
+      <p class="criterion">순위 기준 = 제값연구소 계산 점수 · 건조속도, 소음, 바람 조절 폭, 2026.6 시험 구입가를 25점씩 · 한국소비자원이 매긴 순위 아님</p>
+      <div class="criteria">
+      <div>
+        <h3>같은 것</h3>
+        <dl><dt>안전성</dt><dd>10종 모두 적합</dd><dt>표시사항</dt><dd>10종 모두 적합</dd></dl>
+      </div>
+      <div>
+        <h3>갈린 것</h3>
+        <dl><dt>건조속도</dt><dd>우수 7종 · 양호 3종</dd><dt>소음</dt><dd>76~81dB</dd><dt>열풍온도</dt><dd>52~85℃</dd></dl>
+      </div>
+      <div>
+        <h3>확인할 칸</h3>
+        <dl><dt>풍속 조절</dt><dd>2단 또는 3단 · 최대 24~34m/s</dd><dt>무게</dt><dd>410~560g · 코드 포함</dd><dt>코드 길이</dt><dd>1.55~1.95m</dd></dl>
+      </div>
+      </div>
+      <ul>
+      <li>
+        <span class="tier" style="background: #27ae60">1위 · 88점</span><span class="suits">바람 34~12m/s · 조절 폭 10종 중 가장 넓음 · 건조속도 25 + 소음 20 + 바람 조절 폭 25 + 2026.6 구입가 18</span>
+        <h3>아이닉 iHD01</h3>
+        <p class="facts">7만 원대 · 연간 전기요금 15,400원 · 하루 10분 기준</p>
+        <p class="drawback">단점: 별도 냉풍 버튼과 자동 청소 기능 없음</p>
+        <a class="buy" href="https://link.coupang.com/a/jtGbIVorD2" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+        <p class="listing">연결 상품: 아이닉 BLDC 토탈케어 헤어 드라이어 1700W, iHD01, 화이트</p>
+      </li>
+      <li>
+        <span class="tier" style="background: #2d8fe8">2위 · 78점</span><span class="suits">소음 76dB · 무게 410g · 둘 다 10종 중 가장 작은 값 · 건조속도 25 + 소음 25 + 바람 조절 폭 4 + 2026.6 구입가 24</span>
+        <h3>오아 ODRY-007BE</h3>
+        <p class="facts">5만 원대 · 연간 전기요금 14,200원 · 하루 10분 기준</p>
+        <p class="drawback">단점: 노즐 결합력이 상대적으로 약했음</p>
+        <a class="buy" href="https://link.coupang.com/a/jtGcEBm2iO" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+        <p class="listing">연결 상품: 오아 소닉플로우 BLDC 항공모터 고속 초경량 헤어 드라이기 1800W, ODRY-007BE, 베이지</p>
+      </li>
+      <li>
+        <span class="tier" style="background: #8e44ad">3위 · 67점</span><span class="suits">소음 10종 중 세 번째로 작음 · 건조속도 25 + 소음 15 + 바람 조절 폭 4 + 2026.6 구입가 23</span>
+        <h3>샤오미 GSHGL01LX</h3>
+        <p class="facts">시험 당시 6만 원대 · 연간 전기요금 14,500원 · 하루 10분 기준</p>
+        <p class="drawback">단점: 바람 2단 · 조절 폭 7m/s</p>
+        <p class="missing">쿠팡 링크를 걸지 않은 제품입니다. 제조사나 공식 판매처에서 확인하세요</p>
+      </li>
+      <li>
+        <span class="tier" style="background: #27ae60">4위 · 64점</span><span class="suits">바람 조절 폭 10종 중 두 번째 · 냉풍 버튼 있음 · 건조속도 25 + 소음 0 + 바람 조절 폭 21 + 2026.6 구입가 18</span>
+        <h3>JMW MCI8A01A</h3>
+        <p class="facts">시험 당시 9만 원대 · 연간 전기요금 16,600원 · 하루 10분 기준</p>
+        <p class="drawback">단점: 무게 560g · 10종 중 가장 무거움</p>
+        <p class="missing">쿠팡 링크를 걸지 않은 제품입니다. 제조사나 공식 판매처에서 확인하세요</p>
+      </li>
+      <li>
+        <span class="tier" style="background: #2d8fe8">5위 · 50점</span><span class="suits">시험 구입가 10종 중 가장 낮음 · 건조속도 25 + 소음 0 + 바람 조절 폭 0 + 2026.6 구입가 25</span>
+        <h3>파테크 PD-L9350</h3>
+        <p class="facts">4만 원대 · 연간 전기요금 14,400원 · 하루 10분 기준</p>
+        <p class="drawback">단점: 소음 81dB · 10종 중 가장 큰 값</p>
+        <a class="buy" href="https://link.coupang.com/a/jtGdNPerf2" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+        <p class="listing">연결 상품: 파테크 한일전자 에어소닉 가벼운 BLDC 헤어 드라이어 1600W, 아이보리, PD-L9350</p>
+      </li>
+      </ul>
+      <p class="source">건조속도 등급 = 최대 설정 1분 수분 증발량 · 우수는 원문의 '상대적 우수'</p>
+      <p class="source">소음은 최대 설정·노즐 끼운 값 · 바람은 노즐 뺀 냉풍 설정의 최대~최소 풍속</p>
+      <p class="source">30만 원 미만 BLDC 10종 시험 · 2026.6 구입가 기준 · 단종 예정 1종은 순위에서 뺌</p>
+      <p class="source">항목과 비중을 바꾸면 순서가 달라짐 · 실제 건조는 머리 길이와 숱에 따라 다름</p>
+      <p class="source">BLDC 모터 30만 원 미만 10종 · 건조속도는 최대 설정에서 1분 동안의 수분 증발량 등급</p>
+      <p class="source">가격대는 2026.12 판매가 · 시험 당시는 2026.6 구입가 · 연간 전기요금은 하루 10분, 1kWh 160원 기준</p>
+      <p class="source">자료: 한국소비자원 BLDC 헤어드라이어 10종 시험 (2026.12)</p>
+    </section>
     <footer>
       <p>수치는 공공 기관이 발표한 시험 결과이며 직접 써 본 후기가 아닙니다.</p>
       <p>제품 가격대는 영상에 적힌 달의 판매가라 지금과 다를 수 있습니다. 판매 페이지에서 확인하세요.</p>
       <p>연결 상품의 색상, 크기, 묶음 수는 시험 제품과 다를 수 있습니다.</p>
-      <p>링크 확인일 2026-12-11</p>
+      <p>링크 확인일 2026-12-14</p>
       <p><a href="https://www.youtube.com/channel/UCXH7yYfRCyD2FXcOrmZO2tw">유튜브 채널 보기</a></p>
     </footer>
   </main>
